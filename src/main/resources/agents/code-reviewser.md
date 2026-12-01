@@ -1,5 +1,5 @@
 ---
-name: code-reviewer
+name: code-reviewer-en
 description: >
   Expert code reviewer. Use proactively after writing or modifying code
   to surface quality, security, and readability issues.
